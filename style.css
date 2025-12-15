@@ -1,0 +1,391 @@
+/* Gaya umum halaman */ 
+body { 
+    font-family: "Fredoka", cursive; 
+    background-color: #f8fff6; 
+    color: #333; 
+    margin: 0; 
+    padding: 0; 
+} 
+
+/* Header */ 
+header { 
+    background-color: #2e7d32; 
+    color: white; 
+    padding: 20px; 
+    text-align: center; 
+} 
+
+.container { 
+  max-width: 1000px; 
+  margin: 0 auto; 
+  padding: 0 20px; 
+} 
+ 
+nav { 
+  background-color: #257a01; 
+  position: sticky; 
+  top: 0; 
+  z-index: 1000; 
+  border-bottom: 1px solid #eee; 
+}
+
+nav ul { 
+    list-style: none; 
+    padding: 0; 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+} 
+ 
+nav ul li a { 
+    text-decoration: none; 
+    color: white; 
+    font-weight: bold; 
+} 
+
+.nav-container { 
+  max-width: 1000px; 
+  margin: 0 auto; 
+  padding: 10px 20px; 
+  display: flex; 
+  align-items: center; 
+  /* flex-wrap: wrap; */ 
+} 
+ 
+.logo img { 
+  height: 100px;  
+  width: auto; 
+} 
+ 
+.nav-menu { 
+  display: flex; 
+  gap: 30px; 
+  justify-content: center; 
+  flex-grow:0.75;  
+  list-style: none; 
+  padding: 0; 
+  margin: 0; 
+} 
+ 
+.nav-menu li { 
+  margin-right: 20px; 
+} 
+ 
+.nav-menu li a { 
+  text-decoration: none; 
+  color: #f5f3e7; 
+  padding: 8px 4px; 
+  border-bottom: 2px solid transparent; 
+  transition: 0.3s ease; 
+} 
+ 
+.nav-menu li a:hover, 
+.nav-menu li a.active { 
+  color: #7bae7f; 
+  border-bottom: 2px solid #7bae7f; 
+} 
+ 
+.hero { 
+  background: #e5efdb; 
+  padding: 60px 0; 
+  text-align: center; 
+} 
+ 
+.hero h1 { 
+  font-size: 2.5em; 
+  color: #4b6043;
+} 
+
+.hero p {
+  color: #7ba05b; 
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+ 
+.keunggulan, .testimoni { 
+  padding: 40px 0; 
+  background-color: #f9f8f4;
+} 
+ 
+.fitur-list { 
+  list-style: none; 
+  padding-left: 0; 
+} 
+ 
+.fitur-list li { 
+  margin-bottom: 10px; 
+  background: #e5efdb; 
+  padding: 10px; 
+  border-radius: 6px; 
+  color: #4b6043;
+} 
+ 
+.testimoni .card { 
+  background-color: #fff; 
+  padding: 20px; 
+  border-left: 5px solid #7bae7f; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+  border-radius: 6px; 
+  margin-top: 20px; 
+}
+
+/* Judul halaman */ 
+h2 { 
+  color: #257a01; 
+} 
+ 
+/* Tabel produk */ 
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  margin-top: 20px; 
+} 
+ 
+th, td { 
+  border: 1px solid #ccc; 
+  padding: 12px; 
+  text-align: left; 
+} 
+ 
+th { 
+  background-color: #eee; 
+}
+
+/* h2 STYLING */
+h2 {
+  color: #1b5e20;
+  border-left: 5px solid #66bb6a;
+  padding-left: 10px;
+  font-size: 1.5rem;
+  margin-top: 40px;
+}
+
+/* PROFIL SECTION */
+.profil {
+  width: 80%;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  background: #e8f5e9;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;  /* Susun vertikal: gambar di atas, teks di bawah */
+  align-items: center;     /* Rata tengah horizontal */
+  text-align: center;      /* Rata tengah teks */
+  margin-top: 20px;
+}
+
+.intro img {
+  margin-bottom: 10px;     /* Jarak antara gambar dan teks */
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer lebih menarik */ 
+footer { 
+  background-color: #257a01; 
+  color: white; 
+  text-align: center; 
+  padding: 20px; 
+  margin-top: 40px; 
+} 
+ 
+/* Styling form */
+form {
+  max-width: 600px;            /* ukuran pas seperti contoh ke-2 */
+  width: 100%;                  /* biar responsif di layar kecil */
+  margin: 20px auto;           /* posisi di tengah dengan jarak atas-bawah */
+  background-color: #f4f4f4; 
+  padding: 25px; 
+  border-radius: 10px; 
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+/* Label */
+form label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+label[for="topik"] {
+  margin-top: 60px;   /* turun lebih jauh */
+}
+
+/* Input, select, textarea */
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+  width: 100%;                 /* isi seluruh lebar form, bukan halaman */
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Tinggi textarea */
+form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+/* Checkbox */
+form input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* Tombol kirim */
+form button[type="submit"] {
+  background-color: #257a01;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  align-self: flex-start;  /* tombol tetap di kiri, tidak ikut rata tengah */
+}
+
+form button[type="submit"]:hover {
+  background-color: #77815c;
+}
+
+/* Pesan error */
+.error {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 5px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  form {
+    width: 95%;
+    padding: 15px;
+  }
+}
+
+ 
+/* Gambar dengan card */ 
+img { 
+  max-width: 100%; 
+  height: auto; 
+  display: block; 
+  margin: 10px auto; 
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+} 
+ 
+/* Card container untuk produk atau galeri */ 
+.card { 
+  background-color: #fff; 
+  border-radius: 10px; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); 
+  padding: 16px; 
+  margin: 20px auto; 
+  max-width: 600px; 
+  text-align: center; 
+} 
+
+main {
+  text-align: center;
+  padding: 20px;
+}
+
+.galeri { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px; 
+  padding: 20px; 
+  max-width: 1000px; 
+  margin: 0 auto; 
+}
+
+.galeri { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 20px; 
+  justify-content: center; 
+  padding: 20px; 
+} 
+ 
+.card { 
+  flex: 1 1 250px; 
+  max-width: 300px; 
+  background-color: #fff; 
+  border: 1px solid #ccc; 
+  border-radius: 10px; 
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1); 
+  overflow: hidden; 
+  text-align: center; 
+  padding: 10px; 
+} 
+ 
+.card img { 
+  width: 100%; 
+  height: auto; 
+  border-bottom: 1px solid #ddd; 
+} 
+ 
+/* Responsif untuk layar kecil */ 
+@media (max-width: 768px) { 
+  .galeri { 
+    flex-direction: column; 
+    align-items: center; 
+} 
+.card { 
+max-width: 90%; 
+} 
+}
+
+/* Styling untuk daftar (list) supaya angka/bullet sejajar dengan teks */
+ol, ul {
+  list-style-position: inside; /* angka & bullet masuk ke area teks */
+  padding-left: 0; /* hilangkan jarak kiri */
+  text-align: left; /* teks tetap rata kiri biar rapi */
+  display: inline-block; /* biar daftar sejajar di tengah kalau di dalam <main> yang center */
+}
+
+/* Warna angka/bullet matcha biar khas */
+ol li::marker, ul li::marker {
+  color: #2e7d32; /* hijau matcha */
+  font-weight: bold;
+}
+
+/* BAGIAN PRODUK */
+/* Jarak antara hasil cek usia dan judul Hitung Total Belanja */
+#hasil-usia {
+    margin-bottom: 50px;   /* atur jaraknya di sini */
+}
+
+.wishlist-title {
+    text-align: center;
+    border-left: none;     /* hilangkan border kiri */
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 30px;
+}
+
+/*Saat gambar diklik, tampilkan nama produk di bawahnya. */
+
+.hover-aktif {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.nama-produk {
+  margin-top: 5px;
+  font-weight: bold;
+  color: #2e7d32;
+}
